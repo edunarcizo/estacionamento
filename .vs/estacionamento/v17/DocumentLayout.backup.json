@@ -1,0 +1,225 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|c:\\users\\eduardo\\source\\repos\\estacionamento\\estacionamento\\frmcadastrarveiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\frmcadastrarveiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|c:\\users\\eduardo\\source\\repos\\estacionamento\\estacionamento\\frmlistarvagas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\frmlistarvagas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|c:\\users\\eduardo\\source\\repos\\estacionamento\\estacionamento\\frmlistarvagas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\frmlistarvagas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|c:\\users\\eduardo\\source\\repos\\estacionamento\\estacionamento\\frmcadastrarvaga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\frmcadastrarvaga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|c:\\users\\eduardo\\source\\repos\\estacionamento\\estacionamento\\frmlistarveiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\frmlistarveiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|c:\\users\\eduardo\\source\\repos\\estacionamento\\estacionamento\\frmlistarveiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\frmlistarveiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|c:\\users\\eduardo\\source\\repos\\estacionamento\\estacionamento\\frmcadastrarvaga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\frmcadastrarvaga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|c:\\users\\eduardo\\source\\repos\\estacionamento\\estacionamento\\frmcadastrarveiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\frmcadastrarveiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|c:\\users\\eduardo\\source\\repos\\estacionamento\\estacionamento\\conexao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\conexao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|c:\\users\\eduardo\\source\\repos\\estacionamento\\estacionamento\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|c:\\users\\eduardo\\source\\repos\\estacionamento\\estacionamento\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|c:\\users\\eduardo\\source\\repos\\estacionamento\\estacionamento\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63ADB5F3-F2CF-4F23-834B-B9AE14ED6A00}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmListarVagas.cs",
+              "DocumentMoniker": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\FrmListarVagas.cs",
+              "RelativeDocumentMoniker": "estacionamento\\FrmListarVagas.cs",
+              "ToolTip": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\FrmListarVagas.cs",
+              "RelativeToolTip": "estacionamento\\FrmListarVagas.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA1wCgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:07:50.197Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmCadastrarVeiculo.cs",
+              "DocumentMoniker": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\FrmCadastrarVeiculo.cs",
+              "RelativeDocumentMoniker": "estacionamento\\FrmCadastrarVeiculo.cs",
+              "ToolTip": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\FrmCadastrarVeiculo.cs",
+              "RelativeToolTip": "estacionamento\\FrmCadastrarVeiculo.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAnwFkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:02:41.785Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmCadastrarVaga.cs",
+              "DocumentMoniker": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\FrmCadastrarVaga.cs",
+              "RelativeDocumentMoniker": "estacionamento\\FrmCadastrarVaga.cs",
+              "ToolTip": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\FrmCadastrarVaga.cs",
+              "RelativeToolTip": "estacionamento\\FrmCadastrarVaga.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowBQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T17:55:37.883Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmListarVeiculo.cs",
+              "DocumentMoniker": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\FrmListarVeiculo.cs",
+              "RelativeDocumentMoniker": "estacionamento\\FrmListarVeiculo.cs",
+              "ToolTip": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\FrmListarVeiculo.cs",
+              "RelativeToolTip": "estacionamento\\FrmListarVeiculo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwEkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T16:37:08.797Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\Form1.cs",
+              "RelativeDocumentMoniker": "estacionamento\\Form1.cs",
+              "ToolTip": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\Form1.cs",
+              "RelativeToolTip": "estacionamento\\Form1.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAwwC4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T13:44:57.92Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\Form1.cs",
+              "RelativeDocumentMoniker": "estacionamento\\Form1.cs",
+              "ToolTip": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\Form1.cs [Design]",
+              "RelativeToolTip": "estacionamento\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T11:13:06.457Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\Program.cs",
+              "RelativeDocumentMoniker": "estacionamento\\Program.cs",
+              "ToolTip": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\Program.cs",
+              "RelativeToolTip": "estacionamento\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T18:10:00.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Conexao.cs",
+              "DocumentMoniker": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\Conexao.cs",
+              "RelativeDocumentMoniker": "estacionamento\\Conexao.cs",
+              "ToolTip": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\Conexao.cs",
+              "RelativeToolTip": "estacionamento\\Conexao.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAIwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T17:53:01.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmListarVeiculo.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\FrmListarVeiculo.cs",
+              "RelativeDocumentMoniker": "estacionamento\\FrmListarVeiculo.cs",
+              "ToolTip": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\FrmListarVeiculo.cs [Design]",
+              "RelativeToolTip": "estacionamento\\FrmListarVeiculo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T16:31:51.154Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmListarVagas.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\FrmListarVagas.cs",
+              "RelativeDocumentMoniker": "estacionamento\\FrmListarVagas.cs",
+              "ToolTip": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\FrmListarVagas.cs [Design]",
+              "RelativeToolTip": "estacionamento\\FrmListarVagas.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T16:31:30.019Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmCadastrarVeiculo.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\FrmCadastrarVeiculo.cs",
+              "RelativeDocumentMoniker": "estacionamento\\FrmCadastrarVeiculo.cs",
+              "ToolTip": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\FrmCadastrarVeiculo.cs [Design]",
+              "RelativeToolTip": "estacionamento\\FrmCadastrarVeiculo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T16:31:07.001Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmCadastrarVaga.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\FrmCadastrarVaga.cs",
+              "RelativeDocumentMoniker": "estacionamento\\FrmCadastrarVaga.cs",
+              "ToolTip": "C:\\Users\\Eduardo\\source\\repos\\estacionamento\\estacionamento\\FrmCadastrarVaga.cs [Design]",
+              "RelativeToolTip": "estacionamento\\FrmCadastrarVaga.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T16:30:24.13Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
